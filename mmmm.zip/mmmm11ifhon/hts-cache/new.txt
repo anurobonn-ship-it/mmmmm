@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+07:08:19	3061/3061	---MCZ	200	added ('OK')	text/html	etag:W/%224cca9ef7f81fea512614d54db5c6af1a%22	https://rsvx7-ai.com/	C:/My%20Web%20Sites/mmmm11ifhon/rsvx7-ai.com/index.html	(from )
+07:08:19	1534/1534	---MCZ	200	added ('OK')	text/html	etag:W/%226a5af2e9-bf5%22	https://rsvx7-ai.com/robots.txt		(from )
+07:08:23	18987/18987	---MCZ	200	added ('OK')	application/javascript	etag:W/%227959b4996fa8c5d01998df94ad7dd751%22	https://assets.emergent.sh/scripts/emergent-main.js	C:/My%20Web%20Sites/mmmm11ifhon/assets.emergent.sh/scripts/emergent-main.js	(from https://rsvx7-ai.com/)
+07:08:24	1546231/1546231	---MCZ	200	added ('OK')	application/javascript	etag:W/%224590359fffbfc578054043ff5e983a1a%22	https://rsvx7-ai.com/static/js/main.c07d0232.js	C:/My%20Web%20Sites/mmmm11ifhon/rsvx7-ai.com/static/js/main.c07d0232.js	(from https://rsvx7-ai.com/)
+07:08:24	70297/70297	---MCZ	200	added ('OK')	text/css	etag:W/%2209a697f7b1962bfaf230fd1553c1c947%22	https://rsvx7-ai.com/static/css/main.3904a44e.css	C:/My%20Web%20Sites/mmmm11ifhon/rsvx7-ai.com/static/css/main.3904a44e.css	(from https://rsvx7-ai.com/)
